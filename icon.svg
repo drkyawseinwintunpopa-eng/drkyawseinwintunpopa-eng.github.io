@@ -1,31 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#065f46"/>
-      <stop offset="100%" stop-color="#022c22"/>
-    </linearGradient>
-    <linearGradient id="peakGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#059669"/>
-    </linearGradient>
-    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fde68a"/>
-      <stop offset="100%" stop-color="#d97706"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#042f24"/>
+      <stop offset="55%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#0f5132"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="108" fill="url(#bgGrad)"/>
-  <circle cx="256" cy="256" r="210" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-opacity="0.45"/>
-  <!-- Sun / Taung Kalat spire glow -->
-  <circle cx="336" cy="158" r="34" fill="url(#goldGrad)" opacity="0.9"/>
-  <!-- Main Popa Peak -->
-  <polygon points="88,356 226,154 364,356" fill="url(#peakGrad)"/>
-  <!-- Secondary Volcanic Plug (Taung Kalat) -->
-  <polygon points="244,356 346,204 434,356" fill="#10b981"/>
-  <!-- Golden Pagoda Spire accent on Taung Kalat -->
-  <polygon points="346,174 338,204 354,204" fill="url(#goldGrad)"/>
-  <!-- Foreground Forest Ridge -->
-  <path d="M68,356 Q165,314 256,348 T444,356 L444,392 Q256,416 68,392 Z" fill="#047857"/>
-  <!-- Botanical Leaf Accent -->
-  <path d="M256,282 C226,282 204,310 212,338 C240,342 264,318 256,282 Z" fill="#fde68a"/>
-  <path d="M256,282 C286,282 308,310 300,338 C272,342 248,318 256,282 Z" fill="#a7f3d0"/>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="32" y="32" width="448" height="448" rx="88" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="8"/>
+  <g transform="translate(86, 86) scale(14.16)" fill="none" stroke="#fcd34d" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3.2L3.2 19h17.6L12 3.2z" fill="rgba(251,191,36,0.22)"/>
+    <path d="M8.2 19l3.8-7.6L15.8 19" stroke="#fef3c7"/>
+    <path d="M2.5 19h19"/>
+    <circle cx="18.0" cy="5.8" r="2.1" fill="#fcd34d" stroke="none"/>
+  </g>
 </svg>
